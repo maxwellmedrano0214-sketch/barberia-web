@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Good Style Barber Shop</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #0d0d0d;
+    color: white;
+}
+
+/* HERO */
+.hero {
+    height: 90vh;
+    background: url('https://images.unsplash.com/photo-1585747860715-2ba37e788b70') center/cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 42px;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+/* BOTON */
+.btn {
+    background: #c59d5f;
+    padding: 15px 25px;
+    text-decoration: none;
+    color: white;
+    border-radius: 5px;
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+/* SECCIONES */
+.section {
+    padding: 50px 20px;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+/* PRECIOS */
+.prices {
+    max-width: 400px;
+    margin: auto;
+    text-align: left;
+}
+
+.price-item {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #555;
+    padding: 10px 0;
+}
+
+/* GALERIA */
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.gallery img {
+    width: 250px;
+    border-radius: 10px;
+}
+
+/* WHATSAPP */
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    padding: 15px;
+    border-radius: 50%;
+    color: white;
+    text-decoration: none;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: black;
+}
+@media (max-width: 768px) {
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    .gallery img {
+        width: 90%;
+    }
+
+    .prices {
+        width: 90%;
+    }
+
+    .btn {
+        width: 80%;
+        text-align: center;
+    }
+
+    iframe {
+        width: 100%;
+        height: 250px;
+    }
+
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- PORTADA -->
+<section class="hero">
+    <h1>Good Style Barber Shop</h1>
+    <p>La moda pasa, el estilo jamás</p>
+    <a class="btn" href="https://wa.me/50664175077">Reservar</a>
+</section>
+
+<!-- PRECIOS -->
+<section class="section">
+    <h2>Precios y Servicios</h2>
+
+    <div class="prices">
+        <div class="price-item"><span>Corte general</span><span>₡4000</span></div>
+        <div class="price-item"><span>Corte y barba</span><span>₡5000</span></div>
+        <div class="price-item"><span>Corte adulto mayor</span><span>₡2500</span></div>
+        <div class="price-item"><span>Corte de barba</span><span>₡2500</span></div>
+        <div class="price-item"><span>Marcado</span><span>₡1000</span></div>
+        <div class="price-item"><span>Cejas</span><span>₡1000</span></div>
+    </div>
+
+</section>
+
+<!-- GALERIA -->
+<section class="section">
+    <h2>Trabajos</h2>
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1599351431405-9f9d7fbbd3b3">
+        <img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486">
+        <img src="https://images.unsplash.com/photo-1621607512214-682974801c52">
+    </div>
+</section>
+
+<!-- UBICACION -->
+<section class="section">
+    <h2>Ubicación</h2>
+
+    <iframe 
+        src="https://www.google.com/maps?q=Good%20Style%20Barber%20Shop%20Los%20Chiles&output=embed"
+        width="90%" 
+        height="300" 
+        style="border-radius:10px; border:none;">
+    </iframe>
+
+    <br><br>
+
+    <a class="btn" 
+       href="https://www.google.com/maps/search/?api=1&query=Good+Style+Barber+Shop+Los+Chiles" 
+       target="_blank">
+       Cómo llegar 📍
+    </a>
+
+</section>
+
+<a class="whatsapp" href="https://wa.me/50664175077">💬</a>
+
+<footer>
+© 2026 Good Style Barber Shop
+</footer>
+
+</body>
+</html>
